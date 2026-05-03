@@ -1,0 +1,119 @@
+[
+    {
+        "holding": "Berkshire Hathaway Inc-Cl B",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": -3.07,
+        "type": "Stock"
+    },
+    {
+        "holding": "Energy ETF Vanguard",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": -4.55,
+        "type": "ETF"
+    },
+    {
+        "holding": "Invesco Aerospace & Defense ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": -3.53,
+        "type": "ETF"
+    },
+    {
+        "holding": "Invesco QQQ Trust",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": 5.39,
+        "type": "ETF"
+    },
+    {
+        "holding": "iShares Core MSCI Emerging Markets ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": 9.53,
+        "type": "ETF"
+    },
+    {
+        "holding": "iShares Core U.S. Aggregate Bond ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": -0.69,
+        "type": "Bond"
+    },
+    {
+        "holding": "Ishares Edge MSCI USA Moment Factor ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": 6.99,
+        "type": "ETF"
+    },
+    {
+        "holding": "Ishares Edge MSCI USA Quality Factor ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": 1.53,
+        "type": "ETF"
+    },
+    {
+        "holding": "iShares Future AI & Tech ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": 18.41,
+        "type": "Stock"
+    },
+    {
+        "holding": "Vanguard FTSE Developed Markets ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": 4.53,
+        "type": "ETF"
+    },
+    {
+        "holding": "Vanguard Reit ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": 6.06,
+        "type": "REIT"
+    },
+    {
+        "holding": "Vanguard S&P 500 ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": 32.47,
+        "type": "ETF"
+    },
+    {
+        "holding": "Vanguard Short-Term Treasury ETF",
+        "purchaseValue": null,
+        "currentValue": null,
+        "currentPrice": null,
+        "profitLossAmount": null,
+        "profitLossPercent": -0.35,
+        "type": "Bond"
+    }
+]

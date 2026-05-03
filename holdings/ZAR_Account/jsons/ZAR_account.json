@@ -1,0 +1,200 @@
+[
+    {
+        "holding": "Absa Group Limited",
+        "purchaseValue": 87.22,
+        "currentValue": 101.17,
+        "currentPrice": 232.77,
+        "profitLossAmount": 13.95,
+        "profitLossPercent": 15.99,
+        "type": "Stock"
+    },
+    {
+        "holding": "Capitec Bank Holdings Limited",
+        "purchaseValue": 94.11,
+        "currentValue": 115.64,
+        "currentPrice": 4504,
+        "profitLossAmount": 21.53,
+        "profitLossPercent": 22.88,
+        "type": "Stock"
+    },
+    {
+        "holding": "EasyETFs AI World Actively Managed ETF",
+        "purchaseValue": 92.4,
+        "currentValue": 156.63,
+        "currentPrice": 104.55,
+        "profitLossAmount": 64.23,
+        "profitLossPercent": 69.52,
+        "type": "ETF"
+    },
+    {
+        "holding": "EasyETFs Global Equity Actively Managed ETF",
+        "purchaseValue": 51.44,
+        "currentValue": 62.57,
+        "currentPrice": 17.33,
+        "profitLossAmount": 11.13,
+        "profitLossPercent": 21.64,
+        "type": "ETF"
+    },
+    {
+        "holding": "Growthpoint Properties Limited",
+        "purchaseValue": 65.65,
+        "currentValue": 64.94,
+        "currentPrice": 16.87,
+        "profitLossAmount": -0.71,
+        "profitLossPercent": -1.08,
+        "type": "REIT"
+    },
+    {
+        "holding": "NewGold ETF",
+        "purchaseValue": 35.63,
+        "currentValue": 35.71,
+        "currentPrice": 707.28,
+        "profitLossAmount": 0.08,
+        "profitLossPercent": 0.22,
+        "type": "Commodity"
+    },
+    {
+        "holding": "Purple Group Limited",
+        "purchaseValue": 71.99,
+        "currentValue": 88.93,
+        "currentPrice": 1.89,
+        "profitLossAmount": 16.94,
+        "profitLossPercent": 23.53,
+        "type": "Stock"
+    },
+    {
+        "holding": "Redefine Properties Limited",
+        "purchaseValue": 66.71,
+        "currentValue": 72.4,
+        "currentPrice": 6.3,
+        "profitLossAmount": 5.69,
+        "profitLossPercent": 8.53,
+        "type": "REIT"
+    },
+    {
+        "holding": "Satrix Global Aggregate Bond ETF",
+        "purchaseValue": 82.43,
+        "currentValue": 81.47,
+        "currentPrice": 36.51,
+        "profitLossAmount": -0.96,
+        "profitLossPercent": -1.16,
+        "type": "Bond"
+    },
+    {
+        "holding": "Satrix MSCI China ETF",
+        "purchaseValue": 9.96,
+        "currentValue": 9.78,
+        "currentPrice": 47.6,
+        "profitLossAmount": -0.18,
+        "profitLossPercent": -1.81,
+        "type": "ETF"
+    },
+    {
+        "holding": "Satrix MSCI Emerging Markets ETF",
+        "purchaseValue": 53.7,
+        "currentValue": 60.27,
+        "currentPrice": 85.14,
+        "profitLossAmount": 6.57,
+        "profitLossPercent": 12.23,
+        "type": "ETF"
+    },
+    {
+        "holding": "Satrix Nasdaq 100 ETF",
+        "purchaseValue": 410.47,
+        "currentValue": 488.17,
+        "currentPrice": 258.11,
+        "profitLossAmount": 77.7,
+        "profitLossPercent": 18.93,
+        "type": "ETF"
+    },
+    {
+        "holding": "Satrix Quality South Africa ETF",
+        "purchaseValue": 51.82,
+        "currentValue": 50.46,
+        "currentPrice": 11.4,
+        "profitLossAmount": -1.36,
+        "profitLossPercent": -2.62,
+        "type": "ETF"
+    },
+    {
+        "holding": "Satrix S&P 500 ETF",
+        "purchaseValue": 195.48,
+        "currentValue": 216.03,
+        "currentPrice": 127.02,
+        "profitLossAmount": 20.55,
+        "profitLossPercent": 10.51,
+        "type": "ETF"
+    },
+    {
+        "holding": "Satrix SA Inc AMETF",
+        "purchaseValue": 51.63,
+        "currentValue": 50.67,
+        "currentPrice": 19.97,
+        "profitLossAmount": -0.96,
+        "profitLossPercent": -1.86,
+        "type": "ETF"
+    },
+    {
+        "holding": "SYGNIA ITRIX EUROSTOXX50",
+        "purchaseValue": 56.44,
+        "currentValue": 57,
+        "currentPrice": 114.45,
+        "profitLossAmount": 0.56,
+        "profitLossPercent": 0.99,
+        "type": "ETF"
+    },
+    {
+        "holding": "Sygnia Itrix Global Prop ETF",
+        "purchaseValue": 53.72,
+        "currentValue": 57.88,
+        "currentPrice": 52.27,
+        "profitLossAmount": 4.16,
+        "profitLossPercent": 7.74,
+        "type": "ETF"
+    },
+    {
+        "holding": "SYGNIA ITRIX MSCI JAPAN",
+        "purchaseValue": 53.6,
+        "currentValue": 56.85,
+        "currentPrice": 24.23,
+        "profitLossAmount": 3.25,
+        "profitLossPercent": 6.06,
+        "type": "ETF"
+    },
+    {
+        "holding": "Allan Gray Balanced Fund",
+        "purchaseValue": 19.21,
+        "currentValue": 22.23,
+        "currentPrice": 202.61,
+        "profitLossAmount": 3.02,
+        "profitLossPercent": 15.72,
+        "type": "Unit Trust"
+    },
+    {
+        "holding": "Allan Gray Equity C",
+        "purchaseValue": 19.35,
+        "currentValue": 22.73,
+        "currentPrice": 794.68,
+        "profitLossAmount": 3.38,
+        "profitLossPercent": 17.47,
+        "type": "Unit Trust"
+    },
+    {
+        "holding": "Amplify SCI Property Equity Fund C1",
+        "purchaseValue": 121.37,
+        "currentValue": 171.56,
+        "currentPrice": 4.05,
+        "profitLossAmount": 50.19,
+        "profitLossPercent": 41.35,
+        "type": "Unit Trust"
+    },
+    {
+        "holding": "Fairtree BCI Income Plus Fund A",
+        "purchaseValue": 53.36,
+        "currentValue": 55.24,
+        "currentPrice": 1.28,
+        "profitLossAmount": 1.88,
+        "profitLossPercent": 3.52,
+        "type": "Unit Trust"
+    }
+]

@@ -1,0 +1,332 @@
+[
+    {
+        "property": "BlackBrick Sandton",
+        "address": "Fredman Drive, Sandton, Gauteng",
+        "purchaseValue": 100.62,
+        "rentalYield": "0",
+        "valuationGainLoss": 15.54,
+        "currentValue": 116.16,
+        "valuationGainPercent": 15.444245676803813,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "The Blyde",
+        "address": "Bronkhorstspruit Rd, Willow Park Manor, Pretoria",
+        "purchaseValue": 100.62,
+        "rentalYield": "0.95",
+        "valuationGainLoss": 42.76,
+        "currentValue": 143.38,
+        "valuationGainPercent": 42.496521566289005,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Greenpark Lifestyle Estate",
+        "address": "Cnr Pretoria Road and Sett Street, Boksburg, Gauteng",
+        "purchaseValue": 101.63,
+        "rentalYield": "2.18",
+        "valuationGainLoss": 43.55,
+        "currentValue": 145.18,
+        "valuationGainPercent": 42.85152022040736,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "BlackBrick Cape Town",
+        "address": "Riebeeck Street &, St Georges Mall, Cape Town City Centre",
+        "purchaseValue": 101.63,
+        "rentalYield": "0",
+        "valuationGainLoss": 52.19,
+        "currentValue": 153.82,
+        "valuationGainPercent": 51.352946964478996,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "7 on Middle",
+        "address": "7 Middle Road, Morningside Sandton",
+        "purchaseValue": 209.75,
+        "rentalYield": "0",
+        "valuationGainLoss": -38.44,
+        "currentValue": 171.31,
+        "valuationGainPercent": -18.326579261025028,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "The Polofields",
+        "address": "Polofields Drive, Waterfall, Midrand",
+        "purchaseValue": 80.54,
+        "rentalYield": "2.03",
+        "valuationGainLoss": 54.93,
+        "currentValue": 135.47,
+        "valuationGainPercent": 68.20213558480258,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "The Exchange Lofts",
+        "address": "20 Solomon Street, Braamfontein",
+        "purchaseValue": 74.95,
+        "rentalYield": "0",
+        "valuationGainLoss": 56.22,
+        "currentValue": 131.17,
+        "valuationGainPercent": 75.01000667111407,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "The Monroe",
+        "address": "39 Sturdee Ave, Rosebank",
+        "purchaseValue": 147.32,
+        "rentalYield": "0",
+        "valuationGainLoss": 51.75,
+        "currentValue": 199.07,
+        "valuationGainPercent": 35.127613358675,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Kikuyu",
+        "address": "Maxwell Road, Waterfall City",
+        "purchaseValue": 101.63,
+        "rentalYield": "0.6",
+        "valuationGainLoss": 108.29,
+        "currentValue": 209.92,
+        "valuationGainPercent": 106.55318311522188,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Ballito Groves",
+        "address": "Dolphin Coast, Ballito, KwaZulu-Natal",
+        "purchaseValue": 309.38,
+        "rentalYield": "1.59",
+        "valuationGainLoss": 83.45,
+        "currentValue": 392.83,
+        "valuationGainPercent": 26.973301441592863,
+        "isAuctionOpen": true
+    },
+    {
+        "property": "Four on O - Sea Point",
+        "address": "4 Oliver Road Sea Point",
+        "purchaseValue": 413.71,
+        "rentalYield": "4.07",
+        "valuationGainLoss": 142.35,
+        "currentValue": 556.06,
+        "valuationGainPercent": 34.40816030552803,
+        "isAuctionOpen": true
+    },
+    {
+        "property": "The Bailey",
+        "address": "42 Berkeley Avenue, Bryanston",
+        "purchaseValue": 291.04,
+        "rentalYield": "0.65",
+        "valuationGainLoss": 168.24,
+        "currentValue": 459.28,
+        "valuationGainPercent": 57.80648708081363,
+        "isAuctionOpen": true
+    },
+    {
+        "property": "The Carrington",
+        "address": "112 Loop Street Cape Town City Centre",
+        "purchaseValue": 155.42,
+        "rentalYield": "0",
+        "valuationGainLoss": 50.98,
+        "currentValue": 206.4,
+        "valuationGainPercent": 32.801441255951616,
+        "isAuctionOpen": true
+    },
+    {
+        "property": "Capital on Bath",
+        "address": "72 Bath Avenue, Rosebank",
+        "purchaseValue": 186.77,
+        "rentalYield": "0",
+        "valuationGainLoss": 214.94,
+        "currentValue": 401.71,
+        "valuationGainPercent": 115.0827220645714,
+        "isAuctionOpen": true
+    },
+    {
+        "property": "Hyde Park House",
+        "address": "15 Melville Road, Hyde Park",
+        "purchaseValue": 119.12,
+        "rentalYield": "0",
+        "valuationGainLoss": 38.54,
+        "currentValue": 157.66,
+        "valuationGainPercent": 32.35392881128274,
+        "isAuctionOpen": true
+    },
+    {
+        "property": "The Fynbos",
+        "address": "142 Bree Street, Cape Town City Centre",
+        "purchaseValue": 5.06,
+        "rentalYield": "6.15",
+        "valuationGainLoss": 5.06,
+        "currentValue": 5.06,
+        "valuationGainPercent": 100,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "SIX ON N",
+        "address": "6 Norfolk Road, Sea Point, Cape Town, 8060",
+        "purchaseValue": 245.54,
+        "rentalYield": "1.68",
+        "valuationGainLoss": 36.17,
+        "currentValue": 281.71,
+        "valuationGainPercent": 14.73079742608129,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Capital Pearls",
+        "address": "6 Lagoon Drive, Umhlanga, Durban",
+        "purchaseValue": 688.21,
+        "rentalYield": "6.5",
+        "valuationGainLoss": 185.44,
+        "currentValue": 873.65,
+        "valuationGainPercent": 26.94526380029351,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "The Edge",
+        "address": "1 Paul Kruger Road, Stellenbosch Central, Stellenbosch, 7600",
+        "purchaseValue": 659.69,
+        "rentalYield": "0.88",
+        "valuationGainLoss": 230.99,
+        "currentValue": 890.68,
+        "valuationGainPercent": 35.014931255589744,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Volley Brooklyn",
+        "address": "49 Marais Street, Bailey's Muckleneuk, Pretoria, 0002",
+        "purchaseValue": 119.89,
+        "rentalYield": "2.16",
+        "valuationGainLoss": 21.76,
+        "currentValue": 141.65,
+        "valuationGainPercent": 18.149970806572693,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Akaru Bryanston",
+        "address": "6 Berkeley Ave, Bryanston, Sandton,2191",
+        "purchaseValue": 10.35,
+        "rentalYield": "0",
+        "valuationGainLoss": 5.6,
+        "currentValue": 15.95,
+        "valuationGainPercent": 54.106280193236714,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Seahorse Knysna",
+        "address": "2 Mortimer Street, Knysna",
+        "purchaseValue": 862.21,
+        "rentalYield": "0",
+        "valuationGainLoss": 862.21,
+        "currentValue": 862.21,
+        "valuationGainPercent": 100,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Forty On L",
+        "address": "40 Lion St, Schotsche Kloof, Cape Town, 8001",
+        "purchaseValue": 1091.07,
+        "rentalYield": "0",
+        "valuationGainLoss": 205.34,
+        "currentValue": 1296.41,
+        "valuationGainPercent": 18.82005737487054,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Lallybroch",
+        "address": "Cnr Cottesmore and Bryanston Drive",
+        "purchaseValue": 19.66,
+        "rentalYield": "0",
+        "valuationGainLoss": 3,
+        "currentValue": 22.66,
+        "valuationGainPercent": 15.25940996948118,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Devonbosch",
+        "address": "Bottelary Rd, Cape Town, 7605",
+        "purchaseValue": 514.95,
+        "rentalYield": "2.59",
+        "valuationGainLoss": 15.46,
+        "currentValue": 530.41,
+        "valuationGainPercent": 3.0022332265268474,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Volley Baileys",
+        "address": "52 Nicolson Street, Baileys Mickleneuk",
+        "purchaseValue": 480.22,
+        "rentalYield": "0",
+        "valuationGainLoss": 1.29,
+        "currentValue": 481.51,
+        "valuationGainPercent": 0.26862687934696594,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Orlando Towers Estate",
+        "address": "Corner of Nicholas Street and 2nd Street, Orlando East, Soweto",
+        "purchaseValue": 125.49,
+        "rentalYield": "0",
+        "valuationGainLoss": 15.85,
+        "currentValue": 141.34,
+        "valuationGainPercent": 12.630488485138258,
+        "isAuctionOpen": true
+    },
+    {
+        "property": "The Dawn",
+        "address": "479 Dawn Rd, Lynnwood, Pretoria, 0081",
+        "purchaseValue": 379.56,
+        "rentalYield": "0",
+        "valuationGainLoss": 42.26,
+        "currentValue": 421.82,
+        "valuationGainPercent": 11.133944567393824,
+        "isAuctionOpen": true
+    },
+    {
+        "property": "Monarch Living",
+        "address": "2 Old Oak Road, Tygervalley, Cape Town",
+        "purchaseValue": 231.04,
+        "rentalYield": "0",
+        "valuationGainLoss": 231.04,
+        "currentValue": 231.04,
+        "valuationGainPercent": 100,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "2 On Hill",
+        "address": "100 Coral Rd, Bloubergstrand, Cape Town, 7436",
+        "purchaseValue": 360.23,
+        "rentalYield": "0",
+        "valuationGainLoss": 360.23,
+        "currentValue": 360.23,
+        "valuationGainPercent": 100,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Platinum Square",
+        "address": "74 Gareth Robets Ave, Rustenburg",
+        "purchaseValue": 221.97,
+        "rentalYield": "0",
+        "valuationGainLoss": 221.97,
+        "currentValue": 221.97,
+        "valuationGainPercent": 100,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Vanderbilt",
+        "address": "5 Martin Hammershlag Way,Cape Town City Centre,Cape Town",
+        "purchaseValue": 209.55,
+        "rentalYield": "0",
+        "valuationGainLoss": 209.55,
+        "currentValue": 209.55,
+        "valuationGainPercent": 100,
+        "isAuctionOpen": false
+    },
+    {
+        "property": "Woodstock Quarter",
+        "address": "187 Sir Lowry Rd, Woodstock, Cape Town",
+        "purchaseValue": 219.14,
+        "rentalYield": "0",
+        "valuationGainLoss": 219.14,
+        "currentValue": 219.14,
+        "valuationGainPercent": 100,
+        "isAuctionOpen": false
+    }
+]

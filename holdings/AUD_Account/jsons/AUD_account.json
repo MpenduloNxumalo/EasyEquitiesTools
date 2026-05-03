@@ -1,0 +1,146 @@
+[
+  {
+    "holding": "BetaShares Asia Technology Tigers ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 73.57,
+    "type": "ETF"
+  },
+  {
+    "holding": "BetaShares Cloud Computing ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -14.03,
+    "type": "ETF"
+  },
+  {
+    "holding": "Betashares Crypto Innovators Etf",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 8.1,
+    "type": "ETF"
+  },
+  {
+    "holding": "CSL Limited",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -23.38,
+    "type": "Stock"
+  },
+  {
+    "holding": "Ishares Global High Yield Bond (Aud Hedged) ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -2.25,
+    "type": "Bond"
+  },
+  {
+    "holding": "iShares MSCI Emerging Markets ETF/AU",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 18.61,
+    "type": "ETF"
+  },
+  {
+    "holding": "iShares MSCI Japan ETF/AU",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -0.54,
+    "type": "ETF"
+  },
+  {
+    "holding": "Lake Resources NL",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -26.56,
+    "type": "Stock"
+  },
+  {
+    "holding": "SPDR Dow Jones Global Real Estate Fund",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 1.96,
+    "type": "REIT"
+  },
+  {
+    "holding": "VanEck Vectors FTSE Global Infrastructure Hedged ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 5.74,
+    "type": "Bond"
+  },
+  {
+    "holding": "Vanguard Australian Shares High Yield ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 4.99,
+    "type": "ETF"
+  },
+  {
+    "holding": "Vanguard International Fixed Interest Index Hedged ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -3.7,
+    "type": "Bond"
+  },
+  {
+    "holding": "Vanguard Australian Fixed Interest Index ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 0,
+    "type": "Bond"
+  },
+  {
+    "holding": "Vanguard MSCI Index International Shares ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -1.7,
+    "type": "ETF"
+  },
+  {
+    "holding": "West Wits Mining Ltd",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -30.8,
+    "type": "Stock"
+  },
+  {
+    "holding": "Woodside Energy Group Ltd",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 29.77,
+    "type": "Stock"
+  }
+]

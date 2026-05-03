@@ -1,0 +1,173 @@
+[
+  {
+    "holding": "Adidas AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -6.81,
+    "type": "Consumer Discretionary"
+  },
+  {
+    "holding": "Allianz SE",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 8.18,
+    "type": "Financials"
+  },
+  {
+    "holding": "ASML Holding NV",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 24.19,
+    "type": "Technology"
+  },
+  {
+    "holding": "BASF SE",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 20.8,
+    "type": "Materials"
+  },
+  {
+    "holding": "Bayer AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -5.73,
+    "type": "Healthcare"
+  },
+  {
+    "holding": "Bayerische Motoren Werke AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -10,
+    "type": "Consumer Discretionary"
+  },
+  {
+    "holding": "Beiersdorf AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -18.92,
+    "type": "Consumer Staples"
+  },
+  {
+    "holding": "Deutsche Telekom AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -6.51,
+    "type": "Telecommunications"
+  },
+  {
+    "holding": "E.ON SE",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 8.17,
+    "type": "Utilities"
+  },
+  {
+    "holding": "Linde PLC",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 12.55,
+    "type": "Materials"
+  },
+  {
+    "holding": "Mercedes-Benz Group AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -16.93,
+    "type": "Consumer Discretionary"
+  },
+  {
+    "holding": "Muenchener Rueckversicherungs-Gesellschaft AG in M",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -1.64,
+    "type": "Financials"
+  },
+  {
+    "holding": "Prosus NV",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -12.68,
+    "type": "Technology"
+  },
+  {
+    "holding": "RWE AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 26.16,
+    "type": "Utilities"
+  },
+  {
+    "holding": "SAP SE",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -22.46,
+    "type": "Technology"
+  },
+  {
+    "holding": "Siemens AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 11.07,
+    "type": "Industrials"
+  },
+  {
+    "holding": "Unilever PLC",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -13.31,
+    "type": "Consumer Staples"
+  },
+  {
+    "holding": "Volkswagen AG",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -14.36,
+    "type": "Consumer Discretionary"
+  },
+  {
+    "holding": "Vonovia SE",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -5.66,
+    "type": "Real Estate"
+  }
+]

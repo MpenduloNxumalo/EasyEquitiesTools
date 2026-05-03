@@ -1,0 +1,102 @@
+[
+  {
+    "holding": "BAE Systems PLC",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 3.64,
+    "type": "Stock",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "iShares Core EURO STOXX 50 UCITS ETF EUR Dist",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 6.78,
+    "type": "ETF",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "iShares Core FTSE 100 UCITS ETF GBP Acc",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 2.52,
+    "type": "ETF",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "iShares Core S&P 500 UCITS ETF USD Dist",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": 4.92,
+    "type": "ETF",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "Land Securities Group PLC",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -5.17,
+    "type": "Stock",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "Segro PLC",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": null,
+    "profitLossAmount": null,
+    "profitLossPercent": -7.47,
+    "type": "Stock",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "HAN-GINS Tech Megatrend Equal Weight UCITS ETF",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": 13.39,
+    "profitLossAmount": null,
+    "profitLossPercent": 0,
+    "type": "ETF",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "Auto Trader Group PLC",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": 5.01,
+    "profitLossAmount": null,
+    "profitLossPercent": 0,
+    "type": "Stock",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "HSBC Holdings PLC",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": 13.37,
+    "profitLossAmount": null,
+    "profitLossPercent": 0,
+    "type": "Stock",
+    "isAssetFundable": true
+  },
+  {
+    "holding": "Lloyds Banking Group PLC",
+    "purchaseValue": null,
+    "currentValue": null,
+    "currentPrice": 0.97,
+    "profitLossAmount": null,
+    "profitLossPercent": 0,
+    "type": "Stock",
+    "isAssetFundable": true
+  }
+]

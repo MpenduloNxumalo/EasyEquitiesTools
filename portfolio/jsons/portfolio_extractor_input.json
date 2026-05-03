@@ -1,0 +1,205 @@
+{
+    "Equities": [
+        {
+            "section": "Equities",
+            "accountName": "EasyEquities ZAR",
+            "accountId": "EE974994-3984175",
+            "currency": "ZAR",
+            "currentValue": 2668.23,
+            "profitLossPercent": 13.23,
+            "profitLossAmount": 298.09
+        },
+        {
+            "section": "Equities",
+            "accountName": "EasyEquities USD",
+            "accountId": "EE974994-3984178",
+            "currency": "ZAR",
+            "currentValue": 4901.62,
+            "profitLossPercent": 9.13,
+            "profitLossAmount": 24.52
+        },
+        {
+            "section": "Equities",
+            "accountName": "EasyEquities AUD",
+            "accountId": "EE974994-6649542",
+            "currency": "ZAR",
+            "currentValue": 3207.2,
+            "profitLossPercent": 12.05,
+            "profitLossAmount": 28.73
+        },
+        {
+            "section": "Equities",
+            "accountName": "EasyEquities GBP",
+            "accountId": "EE974994-11872699",
+            "currency": "ZAR",
+            "currentValue": 1269.15,
+            "profitLossPercent": 2.03,
+            "profitLossAmount": 1.11
+        },
+        {
+            "section": "Equities",
+            "accountName": "EasyEquities EUR",
+            "accountId": "EE974994-11872700",
+            "currency": "ZAR",
+            "currentValue": 1076.39,
+            "profitLossPercent": -0.36,
+            "profitLossAmount": -0.2
+        }
+    ],
+    "Retire": [
+        {
+            "section": "Retire",
+            "accountName": "Tax-Free Savings Account",
+            "accountId": "EE974994-3984176",
+            "currency": "ZAR",
+            "currentValue": 801.21,
+            "profitLossPercent": 4.85,
+            "profitLossAmount": 36.93
+        }
+    ],
+    "Properties": [
+        {
+            "section": "Properties",
+            "accountName": "EasyProperties ZAR",
+            "accountId": "EE974994-6595056",
+            "currency": "ZAR",
+            "currentValue": 11287.9,
+            "profitLossPercent": 20.07,
+            "profitLossAmount": 1870.38
+        }
+    ],
+    "Crypto": [
+        {
+            "section": "Crypto",
+            "accountName": "EasyCrypto",
+            "accountId": "MTP687",
+            "currency": "ZAR",
+            "currentValue": 426.83,
+            "profitLossPercent": 1.59,
+            "profitLossAmount": 6.67
+        }
+    ],
+    "Advised": [
+        {
+            "section": "Advised",
+            "accountName": "Money for Cattle",
+            "accountId": "EE974994-10845637",
+            "currency": "ZAR",
+            "currentValue": 0,
+            "profitLossPercent": 0,
+            "profitLossAmount": 0
+        },
+        {
+            "section": "Advised",
+            "accountName": "Financial Goal 2024",
+            "accountId": "EE974994-11139557",
+            "currency": "ZAR",
+            "currentValue": 0,
+            "profitLossPercent": 0,
+            "profitLossAmount": 0
+        },
+        {
+            "section": "Advised",
+            "accountName": "Financial Goal 2024",
+            "accountId": "EE974994-11139558",
+            "currency": "ZAR",
+            "currentValue": 0,
+            "profitLossPercent": 0,
+            "profitLossAmount": 0
+        },
+        {
+            "section": "Advised",
+            "accountName": "Financial Goal 2024",
+            "accountId": "EE974994-11139559",
+            "currency": "ZAR",
+            "currentValue": 0,
+            "profitLossPercent": 0,
+            "profitLossAmount": 0
+        },
+        {
+            "section": "Advised",
+            "accountName": "Emergency Relief Fund",
+            "accountId": "EE974994-11472180",
+            "currency": "ZAR",
+            "currentValue": 3470.84,
+            "profitLossPercent": -13.13,
+            "profitLossAmount": -525
+        },
+        {
+            "section": "Advised",
+            "accountName": "Emergency Relief Fund",
+            "accountId": "EE974994-11472181",
+            "currency": "ZAR",
+            "currentValue": 0,
+            "profitLossPercent": 0,
+            "profitLossAmount": 0
+        },
+        {
+            "section": "Advised",
+            "accountName": "December Fund",
+            "accountId": "EE974994-12686010",
+            "currency": "ZAR",
+            "currentValue": 0,
+            "profitLossPercent": 0,
+            "profitLossAmount": 0
+        }
+    ],
+    "Trade": [
+        {
+            "section": "Trade",
+            "accountName": "EasyTrader Demo ZAR",
+            "accountId": "MT974994-1080022",
+            "currency": "ZAR",
+            "currentValue": 0,
+            "profitLossPercent": 0,
+            "profitLossAmount": 0
+        },
+        {
+            "section": "Trade",
+            "accountName": "EasyTrader ZAR",
+            "accountId": "MT974994-1133623",
+            "currency": "ZAR",
+            "currentValue": 0,
+            "profitLossPercent": 0,
+            "profitLossAmount": 0
+        }
+    ],
+    "Demo Accounts": [
+        {
+            "section": "Demo Accounts",
+            "accountName": "Demo ZAR",
+            "accountId": "EE974994-3984174",
+            "currency": "ZAR",
+            "currentValue": 156845.54,
+            "profitLossPercent": 65.47,
+            "profitLossAmount": 54344.04
+        },
+        {
+            "section": "Demo Accounts",
+            "accountName": "Demo USD",
+            "accountId": "EE974994-3984177",
+            "currency": "ZAR",
+            "currentValue": 230428.8,
+            "profitLossPercent": 47.2,
+            "profitLossAmount": 3823.63
+        }
+    ],
+    "fxRates": [
+        {
+            "pair": "USD/ZAR",
+            "rateZARPerUnit": 16.72
+        },
+        {
+            "pair": "AUD/ZAR",
+            "rateZARPerUnit": 12.01
+        },
+        {
+            "pair": "GBP/ZAR",
+            "rateZARPerUnit": 22.66
+        },
+        {
+            "pair": "EUR/ZAR",
+            "rateZARPerUnit": 19.58
+        }
+    ]
+}

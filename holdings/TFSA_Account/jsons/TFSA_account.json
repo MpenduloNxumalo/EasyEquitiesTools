@@ -1,0 +1,128 @@
+[
+    {
+        "holding": "SAGB R187 10.5% 21/12/26",
+        "purchaseValue": 37.54,
+        "currentValue": 37.3,
+        "currentPrice": 1.06,
+        "profitLossAmount": -0.24,
+        "profitLossPercent": -0.64,
+        "type": "Bond"
+    },
+    {
+        "holding": "SAGB R188 10.5% 21/12/27",
+        "purchaseValue": 38.65,
+        "currentValue": 38.17,
+        "currentPrice": 1.08,
+        "profitLossAmount": -0.48,
+        "profitLossPercent": -1.24,
+        "type": "Bond"
+    },
+    {
+        "holding": "SAGB R2030 8% 31/01/30",
+        "purchaseValue": 23.32,
+        "currentValue": 24.16,
+        "currentPrice": 1.02,
+        "profitLossAmount": 0.84,
+        "profitLossPercent": 3.6,
+        "type": "Bond"
+    },
+    {
+        "holding": "SAGB R2035 8.875% 28/02/35",
+        "purchaseValue": 20.84,
+        "currentValue": 21.94,
+        "currentPrice": 1.02,
+        "profitLossAmount": 1.1,
+        "profitLossPercent": 5.28,
+        "type": "Bond"
+    },
+    {
+        "holding": "SAGB R2040 9% 31/01/40",
+        "purchaseValue": 18.62,
+        "currentValue": 20.57,
+        "currentPrice": 1,
+        "profitLossAmount": 1.95,
+        "profitLossPercent": 10.47,
+        "type": "Bond"
+    },
+    {
+        "holding": "SAGB R2048 8.75% 28/02/48",
+        "purchaseValue": 18.53,
+        "currentValue": 20.17,
+        "currentPrice": 0.97,
+        "profitLossAmount": 1.64,
+        "profitLossPercent": 8.85,
+        "type": "Bond"
+    },
+    {
+        "holding": "Satrix 40 ETF",
+        "purchaseValue": 5.06,
+        "currentValue": 5.26,
+        "currentPrice": 109.35,
+        "profitLossAmount": 0.2,
+        "profitLossPercent": 3.95,
+        "type": "ETF"
+    },
+    {
+        "holding": "Satrix FINI ETF",
+        "purchaseValue": 67.21,
+        "currentValue": 69.81,
+        "currentPrice": 25.84,
+        "profitLossAmount": 2.6,
+        "profitLossPercent": 3.87,
+        "type": "ETF"
+    },
+    {
+        "holding": "Satrix Nasdaq 100 ETF",
+        "purchaseValue": 147.68,
+        "currentValue": 166.02,
+        "currentPrice": 258.56,
+        "profitLossAmount": 18.34,
+        "profitLossPercent": 12.42,
+        "type": "ETF"
+    },
+    {
+        "holding": "Satrix S&P 500 ETF",
+        "purchaseValue": 143.39,
+        "currentValue": 154.16,
+        "currentPrice": 127.19,
+        "profitLossAmount": 10.77,
+        "profitLossPercent": 7.51,
+        "type": "ETF"
+    },
+    {
+        "holding": "Allan Gray Tax-Free Balanced Fund",
+        "purchaseValue": 19.74,
+        "currentValue": 19.94,
+        "currentPrice": 21.68,
+        "profitLossAmount": 0.2,
+        "profitLossPercent": 1.01,
+        "type": "Unit Trust"
+    },
+    {
+        "holding": "Coronation Strategic Income Fund",
+        "purchaseValue": 18.72,
+        "currentValue": 18.51,
+        "currentPrice": 16.33,
+        "profitLossAmount": -0.21,
+        "profitLossPercent": -1.12,
+        "type": "Unit Trust"
+    },
+    {
+        "holding": "Discovery Balanced Fund A",
+        "purchaseValue": 23.31,
+        "currentValue": 23.46,
+        "currentPrice": 3.59,
+        "profitLossAmount": 0.15,
+        "profitLossPercent": 0.64,
+        "type": "Unit Trust"
+    },
+    {
+        "holding": "Discovery Global Multi-Asset Fund",
+        "purchaseValue": 19.69,
+        "currentValue": 20.03,
+        "currentPrice": 1.35,
+        "profitLossAmount": 0.34,
+        "profitLossPercent": 1.73,
+        "type": "Unit Trust"
+    }
+]

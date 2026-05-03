@@ -1,0 +1,42 @@
+[
+    {
+        "symbol": "EC10",
+        "currentValue": 91.99,
+        "lastPrice": 126.88,
+        "sevenDayChangePercent": 3.86,
+        "profitLossPercent": 7.59,
+        "profitLossAmount": 6.49,
+        "img": "https://assets.easycrypto.co.za/images/icons/light/ec10.png?id=0.8746899395397056",
+        "type": "Large Cap / General Equity"
+    },
+    {
+        "symbol": "ECA20",
+        "currentValue": 35.39,
+        "lastPrice": 49.15,
+        "sevenDayChangePercent": 1.9,
+        "profitLossPercent": -0.21,
+        "profitLossAmount": -0.07,
+        "img": "https://assets.easycrypto.co.za/images/icons/light/eca20.png?id=0.8746899395397056",
+        "type": "Large Cap / General Equity"
+    },
+    {
+        "symbol": "ECNMG",
+        "currentValue": 34.13,
+        "lastPrice": 8.51,
+        "sevenDayChangePercent": 10.49,
+        "profitLossPercent": 12,
+        "profitLossAmount": 3.66,
+        "img": "https://assets.easycrypto.co.za/images/icons/light/ecnmg.png?id=0.8746899395397056",
+        "type": "Multi-Sector / General Equity"
+    },
+    {
+        "symbol": "ECE10",
+        "currentValue": 31.04,
+        "lastPrice": 73.91,
+        "sevenDayChangePercent": 1.94,
+        "profitLossPercent": 0.75,
+        "profitLossAmount": 0.23,
+        "img": "https://assets.easycrypto.co.za/images/icons/light/ece10.png?id=0.8746899395397056",
+        "type": "Emerging Markets / Equity"
+    }
+]
